@@ -15,10 +15,10 @@
 //      blocos e o Reed-Solomon (corrige o pedaço riscado ou sujo);
 //   6. o texto: os números, as letras e os bytes (UTF-8).
 //
-//   IkoQR.ler({ data, width, height })  // o texto do QR do centro, ou null
-//   IkoQR.daMatriz(linhas)              // o texto da grade (linhas de true = escuro)
-//   IkoQR.maisPerto(achados, w, h)      // do BarcodeDetector: o texto do do centro
-//   IkoQR.mira().ver(texto, ms)         // o texto quando é para bipar (duas imagens)
+//   CcQR.ler({ data, width, height })  // o texto do QR do centro, ou null
+//   CcQR.daMatriz(linhas)              // o texto da grade (linhas de true = escuro)
+//   CcQR.maisPerto(achados, w, h)      // do BarcodeDetector: o texto do do centro
+//   CcQR.mira().ver(texto, ms)         // o texto quando é para bipar (duas imagens)
 (function (raiz) {
   'use strict';
 
@@ -752,5 +752,5 @@
     };
   }
 
-  raiz.IkoQR = { ler, daMatriz, corrigir, maisPerto, mira, _pretoEBranco: pretoEBranco, _qrs: qrs };
+  raiz.CcQR = { ler, daMatriz, corrigir, maisPerto, mira, _pretoEBranco: pretoEBranco, _qrs: qrs };
 })(typeof window !== 'undefined' ? window : globalThis);
